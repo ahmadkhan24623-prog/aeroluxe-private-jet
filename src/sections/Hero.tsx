@@ -255,7 +255,7 @@ export const Hero: React.FC<HeroProps> = ({ isDark, onToggleTheme }) => {
             <p className="font-bold text-lg md:text-xl text-slate-900 dark:text-white tracking-tight">One simple fly rate.</p>
             <p className="font-medium">A rebate improving continuously.</p>
             <p className="font-medium">Apply in minutes.</p>
-            <p className="italic font-light mt-2 text-xs tracking-wider uppercase opacity-60 text-slate-400 dark:text-slate-600">
+            <p className="italic font-bold mt-2 text-xs tracking-wider uppercase opacity-60 text-[#000000] dark:text-slate-600">
               Built for those who value time.
             </p>
           </div>
